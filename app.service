@@ -1,0 +1,14 @@
+[Unit]
+Description=sql chatbot
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/neosoft/Documents/sql_poc
+ExecStart=/home/neosoft/Documents/sql_poc/myenv/bin/python3.10 app_multiple_dbs.py
+Restart=always
+RestartSec=5
+
+
+[Install]
+WantedBy=multi-user.target
